@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Information for Translators.
+        The "app_name" field corresponds to the name of the application as it appears in the Launcher.
+        You are free to translate it if it is relevant in your language.
+        However, this is optional, and you can retain the term "BT Remote".
+        If you choose to translate it, ensure that the name is 11 characters or fewer if possible.
+        If the text exceeds 11 characters, it's not a problem, but it may not display entirely in all launchers.
+    -->
+    <string name="app_name">Remote</string>
+    <string name="open">Öffnen</string>
+    <string name="close">Schließen</string>
+    <string name="error">Fehler</string>
+    <string name="retry">Erneut versuchen</string>
+
+    <!-- Bluetooth Support -->
+    <string name="bluetooth_not_supported_message">Dein Gerät unterstützt kein Bluetooth.</string>
+
+    <!-- Bluetooth Permission -->
+    <string name="permission">Berechtigung</string>
+    <string name="bluetooth_permission_not_granted">Berechtigung nicht erteilt</string>
+    <string name="bluetooth_permission_message">Du musst den Zugriff auf Bluetooth erlauben.</string>
+    <string name="bluetooth_permission_button">Erlauben</string>
+    <string name="bluetooth_permission_denied_message">Du hast den Bluetooth-Zugriff verweigert.</string>
+
+    <!-- Bluetooth Activation -->
+    <string name="activation">Aktivierung</string>
+    <string name="bluetooth_disabled_info">Bluetooth aus</string>
+    <string name="bluetooth_disabled_message">Das Bluetooth deines Geräts muss eingeschaltet sein, um eine Verbindung zum Zielgerät herzustellen.</string>
+    <string name="bluetooth_enabled_button">Bluetooth einschalten</string>
+
+    <!-- Bluetooth Bonded Devices -->
+    <string name="devices">Geräte</string>
+    <string name="paired_devices">Gekoppelte Geräte</string>
+    <string name="unpair_device">Gerät entkoppeln</string>
+    <string name="unpair">Entkoppeln</string>
+    <string name="unpair_device_warning_message">Dieses Gerät wird vollständig von deinem Gerät entkoppelt. Willst du wirklich fortfahren?</string>
+    <string name="unpair_device_successful">Das Gerät wurde erfolgreich entkoppelt.</string>
+    <string name="unpair_device_failure">Fehlgeschlagen! Das Gerät konnte nicht entkoppelt werden.</string>
+    <string name="automatic_connect">Automatische Verbindung</string>
+    <string name="enabled_automatic_connection_message">Willst du beim Start der App automatisch eine Verbindung zu diesem Gerät herstellen?</string>
+    <string name="disabled_automatic_connection_message">Willst du die automatische Verbindung deaktivieren?</string>
+    <string name="automatic_shorten">Automatisch</string>
+    <string name="favorites">Favoriten</string>
+    <string name="add_to_favorites">Zu Favoriten hinzufügen</string>
+    <string name="remove_from_favorites">Aus Favoriten entfernen</string>
+    <string name="no_device_registered">Auf diesem Gerät ist kein Gerät registriert.</string>
+
+    <!-- Bluetooth Pairing -->
+    <string name="pairing_a_device">Gerät koppeln</string>
+    <string name="available_devices">Verfügbare Geräte</string>
+    <string name="bluetooth_pairing_device_not_found">Kein Gerät gefunden.</string>
+    <string name="refresh">Aktualisieren</string>
+
+    <!-- Pairing from a remote device -->
+    <string name="pairing_from_the_remote_device">Vom Zielgerät aus koppeln</string>
+    <string name="name_of_this_device">Name dieses Geräts: %1$s.</string>
+    <string name="pairing_from_a_remote_device_intro_title">Anleitung zum Koppeln vom Zielgerät aus</string>
+    <string name="pairing_from_a_remote_device_intro_content">Bei manchen Geräten ist die Bluetooth-Sichtbarkeit deaktiviert, sodass die App sie nicht findet. Diese Anleitung hilft dir, das Problem zu lösen, indem sie erklärt, wie du deine Geräte direkt vom Zielgerät aus koppelst.</string>
+    <string name="pairing_from_a_remote_device_step_1_title">1. Bluetooth-Sichtbarkeit einschalten</string>
+    <string name="pairing_from_a_remote_device_step_1_content_1">Du musst zuerst die Bluetooth-Sichtbarkeit auf diesem Gerät einschalten.</string>
+    <string name="pairing_from_a_remote_device_step_1_content_2">Dieses Gerät sollte für andere Geräte unter dem Namen sichtbar sein: %1$s.</string>
+    <string name="enabled_bluetooth_visibility">Bluetooth-Sichtbarkeit eingeschaltet</string>
+    <string name="pairing_from_a_remote_device_step_2_title">2. Beide Geräte koppeln</string>
+    <string name="pairing_from_a_remote_device_step_2_content_1">Auf dem Zielgerät:</string>
+    <string name="pairing_from_a_remote_device_step_2_content_2">- Öffne die Bluetooth-Einstellungen.\n- Wähle die Option, ein neues Gerät zu koppeln.\n- Das Gerät \"%1$s\" sollte in der Liste der verfügbaren Geräte erscheinen.\n- Wähle das Gerät \"%1$s\", um die Kopplung zu starten.</string>
+    <string name="pairing_from_a_remote_device_step_2_content_3">Auf beiden Geräten sollte eine Bestätigungsanfrage zur Kopplung erscheinen. Du musst diese Anfrage auf beiden Geräten annehmen, um die Bluetooth-Kopplung abzuschließen.</string>
+    <string name="pairing_from_a_remote_device_step_2_content_4">Wenn keine Bestätigungsanfrage erscheint, starte Bluetooth auf dem Zielgerät neu und wiederhole die vorherigen Schritte.</string>
+    <string name="pairing_from_a_remote_device_step_3_title">3. Geräte trennen</string>
+    <string name="pairing_from_a_remote_device_step_3_content_1">Wenn die Kopplung geklappt hat, sollte sich das Android-Gerät automatisch mit dem Zielgerät verbinden. Diese Verbindung nutzt jedoch nicht das HID-Protokoll (Human Interface Device), weshalb die Fernbedienung nicht funktioniert. So löst du das Problem:</string>
+    <string name="pairing_from_a_remote_device_step_3_content_2">- Gehe auf deinem Gerät zu den Bluetooth-Einstellungen.\n- Trenne die Verbindung zum Zielgerät von Hand.</string>
+    <string name="open_bluetooth_settings">Bluetooth-Einstellungen öffnen</string>
+    <string name="pairing_from_a_remote_device_step_4_title">4. Abschluss</string>
+    <string name="pairing_from_a_remote_device_step_4_content">Wenn du alle vorherigen Schritte befolgt hast, die Kopplung geklappt hat und du beide Geräte getrennt hast, kannst du die Schaltfläche \"%1$s\" wählen. Das Zielgerät sollte in der Liste der gekoppelten Geräte erscheinen. Wähle es aus, um die Verbindung über das HID-Protokoll herzustellen.</string>
+    <string name="done">Fertig</string>
+    <string name="unknown">unbekannt</string>
+
+    <!-- Enter Bluetooth address manually -->
+    <string name="enter_bluetooth_address_manually">Bluetooth-Adresse von Hand eingeben</string>
+    <string name="bluetooth_address">Bluetooth-Adresse</string>
+    <string name="bluetooth_address_prompt">Gib bitte die Bluetooth-Adresse des Zielgeräts ein:</string>
+    <string name="bluetooth_address_wrong_format">Die eingegebene Adresse hat das falsche Format. Sie muss 6 Paare aus Hexadezimalzeichen enthalten.\nBeispiel: 00:1A:2B:3C:4D:5E.</string>
+
+    <!-- Bluetooth Connecting -->
+    <string name="connection">Verbindung</string>
+    <string name="bluetooth_device_connecting_message">Verbindung zu \"%1$s\" wird hergestellt…</string>
+    <string name="bluetooth_device_disconnecting_message">Verbindung zu \"%1$s\" wird getrennt…</string>
+    <string name="bluetooth_device_no_answer_message">\"%1$s\" hat nicht geantwortet. Wenn es gekoppelt oder geändert wurde, während Remote geschlossen war, kennt es dieses Telefon vielleicht nicht mehr als Tastatur: Entferne auf %1$s das Telefon aus seinen Bluetooth-Geräten und kopple es dann erneut, während Remote geöffnet ist.</string>
+    <string name="bluetooth_getting_ready">Wird vorbereitet</string>
+    <string name="bluetooth_getting_ready_message">Remote bittet Bluetooth, es als Tastatur und Maus zu behandeln. Nach einem Update oder bei gesperrtem Telefon kann das bis zu einer halben Minute dauern.</string>
+    <string name="bluetooth_failed_to_register_app_message">Remote konnte sich bei Bluetooth nicht als Tastatur und Maus registrieren. Tippe auf „Erneut versuchen“. Wenn es weiter scheitert, schalte Bluetooth in den Einstellungen des Telefons aus und wieder ein und öffne dann Remote.</string>
+    <string name="bluetooth_failed_to_connect_to_device">Der Verbindungsversuch zum Zielgerät ist fehlgeschlagen.</string>
+    <string name="bluetooth_failed_try_again">Bitte versuche es erneut.</string>
+
+    <!-- Remote Screen -->
+    <string name="remote">Fernbedienung</string>
+    <string name="more">Mehr</string>
+    <string name="disconnect">Trennen</string>
+    <string name="direction_arrows">Richtungspfeile</string>
+    <string name="more_buttons">Weitere Tasten</string>
+
+    <!-- Widgets -->
+    <string name="connect">Verbinden</string>
+    <string name="media_controls">Mediensteuerung</string>
+
+    <!-- Settings -->
+    <string name="settings">Einstellungen</string>
+    <string name="appearance">Darstellung</string>
+    <string name="theme">Farbschema</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Hell</string>
+    <string name="theme_dark">Dunkel</string>
+    <string name="theme_black">Echtes Schwarz für das dunkle Farbschema</string>
+    <string name="theme_black_oled_info">Verbraucht auf OLED-Bildschirmen weniger Energie</string>
+    <string name="dynamic_colors">Dynamische Farben</string>
+    <string name="full_screen">Vollbild</string>
+    <string name="turn_with_phone">Mit dem Telefon zur Seite drehen</string>
+    <string name="mouse_pointer_speed">Zeigergeschwindigkeit</string>
+    <string name="mouse_scroll_speed">Scrollgeschwindigkeit</string>
+    <string name="invert_mouse_scrolling_direction">Scrollrichtung umkehren</string>
+    <string name="use_the_gyroscope_to_control_the_mouse">Gyroskop zur Maussteuerung verwenden</string>
+    <string name="keyboard_and_input_field">Tastatur und Eingabefeld</string>
+    <string name="clear_input_field">Eingabefeld nach dem Senden von Text leeren</string>
+    <string name="integrate_advanced_keyboard_into_the_view">Erweiterte Tastatur in die Ansicht integrieren</string>
+    <string name="user_interface">Oberfläche</string>
+    <string name="use_minimalist_interface">Minimalistische Fernbedienung</string>
+    <string name="use_mouse_navigation_by_default">Standardmäßig Mausnavigation verwenden</string>
+    <string name="minimalist_interface_info">Ohne die Tasten für Kanalnummern</string>
+    <string name="navigation_mode">Navigationsmodus</string>
+    <string name="d_pad">Steuerkreuz</string>
+    <string name="d_pad_description">Navigation über Richtungstasten</string>
+    <string name="touchpad">Touchpad</string>
+    <string name="touchpad_description">Navigation über Berührungsgesten</string>
+    <string name="use_enter_for_selection_title">Eingabetaste zur Auswahl verwenden</string>
+    <string name="use_enter_for_selection_summary">Aktiviere diese Option nur, wenn die Auswahltaste nicht funktioniert</string>
+    <string name="assign_action_volume_up_button">Lauter-Taste</string>
+    <string name="assign_action_volume_down_button">Leiser-Taste</string>
+    <string name="advanced_options">Sonstiges</string>
+    <string name="show_remote_buttons_in_notification">Tasten der Fernbedienung in der Benachrichtigung anzeigen</string>
+    <string name="hide_bluetooth_activation_button">Bluetooth-Aktivierungsknopf beim App-Start ausblenden</string>
+    <string name="about">Über</string>
+    <string name="language">Sprache</string>
+    <string name="third_party_library">Bibliotheken von Drittanbietern</string>
+    <string name="website">Webseite</string>
+    <string name="source_code">Quellcode</string>
+    <string name="code_version">Version %1$s</string>
+    <string name="default_option">Standard</string>
+
+    <!-- Keyboard -->
+    <string name="keyboard">Tastatur</string>
+    <string name="keyboard_language">Tastatursprache</string>
+    <string name="keyboard_language_info">Stelle sicher, dass die gewählte Tastatursprache der auf dem Zielgerät eingestellten entspricht.</string>
+    <string name="advanced_keyboard">Erweiterte Tastatur</string>
+    <string name="keyboard_english_us">Englisch (Vereinigte Staaten)</string>
+    <string name="keyboard_english_uk">Englisch (Vereinigtes Königreich)</string>
+    <string name="keyboard_spanish">Spanisch</string>
+    <string name="keyboard_french">Französisch</string>
+    <string name="keyboard_german">Deutsch</string>
+    <string name="keyboard_russian">Russisch</string>
+    <string name="keyboard_czech">Tschechisch</string>
+    <string name="keyboard_polish">Polnisch</string>
+    <string name="keyboard_portuguese">Portugiesisch</string>
+    <string name="keyboard_portuguese_br">Portugiesisch (Brasilien)</string>
+    <string name="keyboard_greek">Griechisch</string>
+    <string name="keyboard_turkish">Türkisch</string>
+    <string name="keyboard_hebrew">Hebräisch</string>
+    <string name="keyboard_bulgarian">Bulgarisch</string>
+    <string name="keyboard_ukrainian">Ukrainisch</string>
+    <string name="keyboard_persian">Persisch</string>
+    <string name="keyboard_arabic">Arabisch</string>
+    <string name="send">Senden</string>
+    <string name="enter">Eingabe</string>
+    <string name="escape">Esc</string>
+    <string name="delete">Entf</string>
+    <string name="keyboard_tab">Tab</string>
+    <string name="space_bar">Leertaste</string>
+    <string name="print_screen">Druck</string>
+    <string name="shift">Umschalt</string>
+    <string name="meta">Meta</string>
+    <string name="ctrl">Strg</string>
+    <string name="alt">Alt</string>
+    <string name="alt_gr">Alt Gr</string>
+    <string name="page_up">Bild auf</string>
+    <string name="page_down">Bild ab</string>
+
+    <!-- Remote button description -->
+    <string name="pick">Auswählen</string>
+    <string name="up">Oben</string>
+    <string name="down">Unten</string>
+    <string name="left">Links</string>
+    <string name="right">Rechts</string>
+    <string name="play_pause">Wiedergabe / Pause</string>
+    <string name="play">Wiedergabe</string>
+    <string name="pause">Pause</string>
+    <string name="stop">Stopp</string>
+    <string name="repeat">Wiederholen</string>
+    <string name="previous">Zurück</string>
+    <string name="next">Weiter</string>
+    <string name="previous_track">Vorheriger Titel</string>
+    <string name="next_track">Nächster Titel</string>
+    <string name="rewind">Zurückspulen</string>
+    <string name="forward">Vorspulen</string>
+    <string name="volume_up">Lauter +</string>
+    <string name="volume_down">Leiser -</string>
+    <string name="brightness_up">Heller +</string>
+    <string name="brightness_down">Dunkler -</string>
+    <string name="mute">Stumm</string>
+    <string name="home">Start</string>
+    <string name="back">Zurück</string>
+    <string name="standby">Standby</string>
+    <string name="next_channel">Nächster Kanal</string>
+    <string name="previous_channel">Vorheriger Kanal</string>
+    <string name="power">Ein/Aus</string>
+    <string name="menu">Menü</string>
+    <string name="closed_captions">Untertitel</string>
+    <!-- Short labels under the round buttons of More Buttons, four to a row -->
+    <string name="brightness_down_short">Dunkler</string>
+    <string name="brightness_up_short">Heller</string>
+    <string name="screenshot">Aufnahme</string>
+    <string name="tv">TV</string>
+    <string name="red_menu_button">Rot</string>
+    <string name="green_menu_button">Grün</string>
+    <string name="blue_menu_button">Blau</string>
+    <string name="yellow_menu_button">Gelb</string>
+
+    <!-- Mouse -->
+    <string name="mouse">Maus</string>
+    <string name="mouse_click_left">Linksklick</string>
+    <string name="mouse_click_right">Rechtsklick</string>
+    <string name="mouse_click_middle">Mittelklick</string>
+    <string name="mouse_wheel_up">Nach oben wischen</string>
+    <string name="mouse_wheel_down">Nach unten wischen</string>
+    <string name="mouse_pad_tap">Tippen</string>
+
+    <!-- Notification -->
+    <string name="notification_channel_name">Bluetooth-HID-Verbindung</string>
+    <string name="connected_on">Verbunden mit %1$s</string>
+    <string name="connected_off">Keine Geräte verbunden</string>
+
+    <!-- Help messages -->
+    <string name="information">Information</string>
+    <string name="help_info_message">Wenn du Probleme hast, sieh bitte im Hilfebereich nach.</string>
+    <string name="help_info_hid_service_not_initialized_message">Der HID-Dienst wurde nicht initialisiert. Sieh bitte im Hilfebereich nach.</string>
+
+    <string name="help">Hilfe</string>
+
+    <string name="help_select_device_from_list">Wähle das Gerät, mit dem du dich verbinden willst, aus der Liste der gekoppelten Geräte.</string>
+    <string name="help_missing_device_title">Fehlendes Gerät</string>
+    <string name="help_missing_device_message">Wenn das Zielgerät nicht in der Liste der gekoppelten Geräte erscheint, musst du es koppeln, indem du auf das Symbol in der oberen Leiste drückst.</string>
+    <string name="help_device_failed_connection_title">Verbindungsfehler</string>
+    <string name="help_device_failed_connection_message_1">Wenn du keine Verbindung zum Zielgerät herstellen kannst, befolge bitte die folgenden Hinweise:</string>
+    <string name="help_device_failed_connection_check_1">• Stelle sicher, dass das Zielgerät mit Android oder Android TV läuft.</string>
+    <string name="help_device_failed_connection_check_2">• Stelle sicher, dass Bluetooth auf dem Zielgerät eingeschaltet ist.</string>
+    <string name="help_device_failed_connection_check_3">• Stelle sicher, dass beide Geräte nah genug beieinander sind.</string>
+    <string name="help_device_failed_connection_check_4">• Versuche mehrmals, dich zu verbinden.</string>
+    <string name="help_device_failed_connection_message_2">Wenn du trotz dieser Prüfungen weiterhin keine Verbindung zum Zielgerät herstellen kannst, gehe so vor:</string>
+    <string name="help_device_failed_connection_check_5">• Entkopple die beiden Geräte, sowohl auf dem aktuellen Gerät als auch auf dem Zielgerät.</string>
+    <string name="help_device_failed_connection_check_6">• Kopple die beiden Geräte erneut, indem du auf das Symbol in der oberen Leiste drückst.</string>
+    <string name="help_device_failed_connection_message_3">Wenn das Problem bleibt, stelle sicher, dass der Bluetooth-Sensor deiner Geräte nicht defekt ist.</string>
+
+    <string name="help_paring_select_device_from_list">Wähle das Gerät, das du koppeln willst, aus der Liste der verfügbaren Geräte.</string>
+    <string name="help_pairing_missing_device_message_1">Wenn das Gerät, das du koppeln willst, nicht erscheint, befolge die folgenden Hinweise:</string>
+    <string name="help_pairing_missing_device_check_2">• Stelle sicher, dass die Bluetooth-Sichtbarkeit auf dem Zielgerät eingeschaltet ist.</string>
+    <string name="help_pairing_missing_device_check_location_for_android_11_or_less">• Stelle sicher, dass die Standortdienste auf deinem Gerät eingeschaltet sind.</string>
+    <string name="help_pairing_connection_initialization_error_message_1">Wenn du beide Geräte erfolgreich gekoppelt hast, aber Fehler \"%1$s\" oder \"%2$s\" auftreten:</string>
+    <string name="help_pairing_device_failed_connection_message_1">Wenn du beide Geräte erfolgreich gekoppelt hast, aber keine Verbindung zum Zielgerät herstellen kannst, befolge bitte die folgenden Hinweise:</string>
+
+    <string name="help_remote_control_buttons_are_not_working_title">Tasten der Fernbedienung</string>
+    <string name="help_remote_control_buttons_are_not_working_message">Wenn Tastatur, Maus oder bestimmte Tasten nicht funktionieren, befolge die folgenden Hinweise:</string>
+    <string name="help_remote_control_buttons_are_not_working_check_2">• Trenne die Verbindung zum Zielgerät.</string>
+    <string name="help_remote_control_buttons_are_not_working_check_3">• Entkopple die Geräte, auf diesem Gerät und auf dem Zielgerät.</string>
+    <string name="help_remote_control_buttons_are_not_working_check_4">• Kopple die beiden Geräte dann mit dieser Anwendung erneut.</string>
+    <string name="help_remote_control_buttons_are_not_working_message_2">Jede Anwendung, die das HID-Protokoll nutzt, kann auf ein anderes Profil setzen. Wenn du deine Geräte zuvor über eine andere Anwendung gekoppelt hast, musst du sie vielleicht erneut koppeln, um das Profil zurückzusetzen. Ohne diesen Schritt funktionieren die Tasten möglicherweise nicht wie erwartet oder senden falsche Werte.</string>
+    <string name="help_keyboard_wrong_character_sent_message">Wenn falsche Zeichen gesendet werden, musst du die physische Tastatur auf dem Zielgerät so einstellen, dass sie zur in den App-Einstellungen gewählten Sprache passt.</string>
+
+    <string name="help_hid_service_not_initialized_title">HID-Dienst nicht initialisiert</string>
+    <string name="help_hid_service_not_initialized_message_1">Wenn eine Meldung anzeigt, dass der HID-Dienst nicht initialisiert wurde, gehe bitte zu den Entwickleroptionen deines Geräts und suche die Option \"Disable Bluetooth HID Device Profile\":</string>
+    <string name="help_hid_service_not_initialized_message_2">• Wenn diese Option verfügbar ist, deaktiviere sie und starte dein Gerät dann neu. Nach dem Neustart sollte das HID-Profil normal funktionieren.</string>
+    <string name="help_hid_service_not_initialized_message_3">• Wenn diese Option nicht verfügbar ist, unterstützt dein Gerät das HID-Profil möglicherweise nicht. In dem Fall kannst du diese Anwendung auf diesem Gerät leider nicht verwenden.</string>
+
+    <!-- No translatable -->
+
+    <!-- Third Library -->
+
+    <!-- Android Jetpack Libraries -->
+
+    <!-- Koin Library -->
+    <!-- Kotlin Serialization Library -->
+
+
+    <!-- Remote (enkaku) -->
+    <string name="kodi_only_no_bluetooth">Dieses Telefon hat kein Bluetooth, daher kann Remote Kodi nur über Wi-Fi steuern.</string>
+    <string name="searching">Wird gesucht…</string>
+    <string name="about_title">Remote %1$s</string>
+    <string name="about_what">Eine Bluetooth-Fernbedienung, Tastatur und Maus für einen Fernseher, eine Media-Box oder einen Computer. Auf der anderen Seite ist nichts zu installieren: Sie koppelt sich wie eine Tastatur, und Kodi geht auch über Wi-Fi.</string>
+    <string name="about_privacy_heading">Datenschutz</string>
+    <string name="about_privacy_1">Die App verbindet sich nur mit den Orten, die du wählst. Über Bluetooth spricht sie mit den Geräten, die du koppelst, und sendet ihnen, was du drückst und tippst.</string>
+    <string name="about_privacy_2">Über Wi-Fi spricht sie mit der von dir eingegebenen Kodi-Adresse in deinem eigenen Netzwerk über einfaches HTTP: Sie sendet die gedrückten Tasten und den eingegebenen Text sowie den Kodi-Benutzernamen und das Passwort, falls du sie angibst.</string>
+    <string name="about_privacy_3">Diese Anmeldung wird auf diesem Telefon mit einem Schlüssel aufbewahrt, der es nicht verlassen kann, und geht nirgendwo sonst hin. Einfaches HTTP wird nur für ein Kodi in deinem eigenen Netzwerk verwendet (eine private Adresse wie 192.168.x.x); jede andere Adresse wird abgelehnt, bevor irgendetwas, auch die Anmeldung, gesendet wird.</string>
+    <string name="about_privacy_4">Bluetooth wird zum Koppeln und Verbinden verwendet; unter Android 11 und älter fragt Android außerdem nach dem Standort, um nach Geräten zu suchen, und er wird für nichts anderes verwendet.</string>
+    <string name="about_privacy_5">Benachrichtigungen enthalten die Tasten der Fernbedienung, und ein Vordergrunddienst hält die Verbindung, während der Bildschirm aus ist. Es gibt keine Werbung, keine Analysen und kein Tracking. Nichts wird an den Hersteller der App gesendet. „Lamas füttern“ in „Über“ öffnet eine Spendenseite (square.link) in deinem Browser, nur wenn du darauf drückst. Die App sendet nichts dorthin; wenn du spendest, wird die Zahlung auf dieser Seite von Square abgewickelt, nicht von dieser App.</string>
+    <string name="about_terms_heading">Bedingungen</string>
+    <string name="about_terms">Diese App ist freie Software unter der GNU General Public License v3 oder später. Sie kommt ohne Gewährleistung: Nutzung auf eigenes Risiko. Eine Spende über „Lamas füttern“ ist freiwillig und schaltet nichts frei: Die App ist mit oder ohne Spende dieselbe.</string>
+    <string name="about_after">Nach BT Remote von Atharok, GPL 3.0 oder später.</string>
+    <string name="about_bundled">Mudita Mindful Design, Material-Symbole und Koin, Apache 2.0</string>
+    <string name="about_no_browser_address">Es ist kein Browser installiert. Die Adresse lautet %1$s.</string>
+    <string name="about_source">github.com/wanderwildwood/enkaku</string>
+    <!-- The donation link label, beside a drawing of a llama. A fixed phrase: a verb and an object, so the reader knows what pressing it does -->
+    <string name="about_feed_the_llamas">Lamas füttern</string>
+    <string name="about_close">Schließen</string>
+
+    <!-- Kodi over Wi-Fi -->
+    <string name="kodi_over_wifi">Kodi über Wi-Fi</string>
+    <string name="kodi_find">Kodi in diesem Netzwerk finden</string>
+    <string name="kodi_last_used">Zuletzt verwendet</string>
+    <string name="kodi_on_this_network">In diesem Netzwerk</string>
+    <string name="kodi_none_found">Noch kein Kodi hat geantwortet. Prüfe, ob dieses Telefon Wi-Fi eingeschaltet hat und im selben Netzwerk wie Kodi ist. Kodi zeigt sich hier, wenn unter Einstellungen › Dienste › Allgemein › Dienste für andere Systeme ankündigen eingeschaltet ist.</string>
+    <string name="kodi_enter_address">Adresse eingeben</string>
+    <string name="kodi_forget">%1$s vergessen</string>
+    <string name="kodi_forget_armed">%1$s vergessen — tippe erneut</string>
+    <string name="kodi_address_title">Kodis Adresse</string>
+    <string name="kodi_address">Adresse</string>
+    <string name="kodi_port">Port</string>
+    <string name="kodi_username">Benutzername</string>
+    <string name="kodi_password">Passwort</string>
+    <string name="kodi_address_note">Kodis Adresse und Port stehen unter Einstellungen › Dienste › Steuerung, mit eingeschaltetem „Fernsteuerung über HTTP erlauben“. Der Benutzername ist kodi, sofern er dort nicht geändert wurde.</string>
+    <string name="kodi_login_note">Kodi fragte nach seinem Benutzernamen und Passwort aus Einstellungen › Dienste › Steuerung.</string>
+    <string name="kodi_address_wrong">Unter dieser Adresse und diesem Port ist Kodi nicht erreichbar.</string>
+    <string name="kodi_not_local">%1$s liegt nicht in diesem Netzwerk. Kodis Anmeldung wird unverschlüsselt übertragen, daher spricht Remote nur mit einem Kodi in deinem eigenen Wi-Fi (eine Adresse wie 192.168.1.20), und es wurde nichts gesendet.</string>
+    <string name="kodi_press_not_local">Dieses Kodi liegt nicht in diesem Netzwerk, daher wurde nichts gesendet.</string>
+    <string name="pairing_screen_missing">Dieses Telefon hat keinen Bildschirm dafür. Erledige es von Hand in den Einstellungen unter Bluetooth.</string>
+    <string name="kodi_connecting">Kodi unter %1$s wird gefragt.</string>
+    <string name="kodi_unreachable">Unter %1$s hat nichts geantwortet. Kodi muss an sein, in diesem Wi-Fi sein und „Fernsteuerung über HTTP erlauben“ eingeschaltet haben.</string>
+    <string name="kodi_refused">%1$s hat geantwortet, aber nicht wie Kodi: %2$s</string>
+    <string name="kodi_press_unreachable">Kodi hat nicht geantwortet. Prüfe, ob es an ist und in diesem Wi-Fi ist.</string>
+    <string name="kodi_press_refused">Kodi hat das nicht angenommen: %1$s</string>
+    <string name="kodi_refused_http">sein Webserver hat den Fehler %1$d gemeldet</string>
+    <string name="kodi_refused_not_jsonrpc">die Antwort war kein JSON-RPC</string>
+    <string name="kodi_refused_not_kodi">es hat auf den Ping nicht wie Kodi geantwortet</string>
+    <string name="kodi_press_login">Kodi hat den Benutzernamen oder das Passwort abgelehnt.</string>
+    <!-- Licences page, reached from About -->
+    <string name="licences_title">Lizenzen</string>
+    <string name="licences_back">Zurück</string>
+    <string name="licences_source_head">Quellcode</string>
+    <string name="licences_no_text">%s benötigt hier keinen Lizenztext.</string>
+    <string name="licences_licence">Remote ist freie Software unter der GNU General Public License, Version 3 oder später. Copyright wander wildwood und Atharok für die Teile, die von ihnen stammen (BT Remote). Worauf sie aufbaut, behält seine eigenen Lizenzen, die unten aufgeführt sind.</string>
+    <string name="licences_full_head">Vollständige Texte</string>
+    <string name="licences_full_gpl">GNU General Public License, Version 3 (vollständiger Text)</string>
+    <string name="licences_full_apache">Apache License 2.0 (vollständiger Text)</string>
+    <string name="licences_full_ofl">SIL Open Font License 1.1 (vollständiger Text)</string>
+    <!-- shared-about: contact row + privacy section (edit in /opt/projects/shared-about) -->
+    <string name="about_write_to">Schreib an %1$s</string>
+    <string name="about_no_mail_app">Es ist keine E-Mail-App installiert. Die Adresse lautet %1$s.</string>
+    <!-- shared-about: what a screen reader says for an About drawer, the heading passed in -->
+    <string name="about_open_drawer">%1$s öffnen</string>
+    <string name="about_close_drawer">%1$s schließen</string>
+    <string name="about_intro_head">Was sie tut</string>
+    <string name="about_contact_head">Kontakt</string>
+    <string name="about_links_head">Links</string>
+    <string name="privacy_who_title">Wer wir sind</string>
+    <string name="privacy_who">Diese App wird von wander wildwood hergestellt, einem unabhängigen Entwickler: eine Person, kein Unternehmen. Damit ist wander wildwood der Verantwortliche für alles, was die App selbst verarbeitet, und das ist sehr wenig: Was du eingibst, bleibt auf diesem Telefon. Das Einzige, was hinausgeht, sind deine Tastendrücke, Zeigerbewegungen und eingegebenen Texte an das Gerät, das du per Bluetooth koppelst, oder an das Kodi, das du in deinem Wi-Fi wählst (mit seiner Anmeldung, falls es eine verlangt), und beim Entwickler kommt nichts an.</string>
+    <string name="privacy_contact_title">Wie du uns erreichst</string>
+    <string name="privacy_contact">Schreib an email@wanderthe.dev, zu deinen Daten oder zu allem anderen.</string>
+    <string name="privacy_rights_title">Deine Rechte</string>
+    <string name="privacy_rights">Nach der DSGVO kannst du verlangen, die über dich gespeicherten Daten einzusehen, sie berichtigen oder löschen zu lassen, ihre Nutzung einzuschränken oder ihr zu widersprechen, eine Kopie mitzunehmen, eine Einwilligung zu widerrufen und dich bei einer Datenschutzbehörde zu beschweren. Da die App das Gespeicherte nur auf deinem Telefon hält, kannst du das meiste selbst tun: „Vergessen“ auf dem Kodi-Bildschirm verwenden, um das Kodi und seine Anmeldung zu entfernen, die App-Daten in Androids Einstellungen löschen oder die App deinstallieren. Ein eigener Server ist deiner: Was er aufbewahrt, liegt bei dir.</string>
+    <string name="privacy_basis_title">Rechtsgrundlage und Speicherdauer</string>
+    <string name="privacy_basis">Die App liefert dem Entwickler keine personenbezogenen Daten, daher braucht der Entwickler dafür keine Rechtsgrundlage nach der DSGVO. Was die App auf diesem Telefon tut, tut sie für dich und deinen eigenen Gebrauch. Wenn sie einen Dienst oder Server kontaktiert, geschieht das zur Bereitstellung einer von dir genutzten Funktion (Art. 6 Abs. 1 lit. b DSGVO).</string>
+    <string name="privacy_kept">Was die App auf diesem Telefon speichert, bleibt, bis du es löschst, die App-Daten in Androids Einstellungen löschst oder die App deinstallierst. Was außerhalb der App gesichert, geteilt oder synchronisiert wird, bleibt dort, bis es dort entfernt wird. Wie lange ein Dienst oder Server eine Anfrage aufbewahrt, bestimmt, wer ihn betreibt.</string>
+    <string name="privacy_home">Wenn Home, der Launcher des Autors, auf dem Telefon installiert ist, folgt die App dessen Dunkelmodus-Schalter. Sie fragt Home nur, ob der Dunkelmodus aktiv ist, und die Antwort bleibt auf dem Telefon.</string>
+    <string name="legal_updated">Zuletzt aktualisiert am 29. Dezember 2026.</string>
+    <!-- /shared-about -->
+    <string name="kodi_save_backup">Kodi-Box in eine Datei speichern</string>
+    <string name="kodi_save_backup_note">Ihr Name, ihre Adresse, ihr Port und ihr Anmeldename sowie ob die Fernbedienung mit Kodi öffnet, in einer Datei deiner Wahl. Nicht das Passwort.</string>
+    <string name="kodi_restore_backup">Kodi-Box aus einer Datei wiederherstellen</string>
+    <string name="kodi_restore_backup_armed">Wiederherstellen: Die jetzt gemerkte Kodi-Box wird durch die aus der Datei ersetzt. Tippe erneut, um sie auszuwählen</string>
+    <string name="kodi_restore_backup_note">Das Passwort wird erneut abgefragt, außer es ist dieselbe Box mit demselben Anmeldenamen, die hier schon gemerkt ist.</string>
+    <string name="kodi_backup_saved">Kodi-Box gespeichert.</string>
+    <string name="kodi_backup_not_saved">Die Datei konnte nicht geschrieben werden.</string>
+    <string name="kodi_restore_done">Wiederhergestellt. Die Fernbedienung merkt sich jetzt %1$s.</string>
+    <string name="kodi_restore_done_none">Wiederhergestellt. Die Datei enthielt keine Kodi-Box, daher wird keine gemerkt.</string>
+    <string name="kodi_restore_not_ours">Diese Datei ist keine Sicherung aus dieser App. Nichts wurde geändert.</string>
+    <string name="kodi_restore_newer">Diese Sicherung stammt aus einer neueren Version dieser App. Aktualisiere die App und versuche es erneut. Nichts wurde geändert.</string>
+    <string name="kodi_restore_damaged">Diese Sicherung ist beschädigt und wurde nicht verwendet. Nichts wurde geändert.</string>
+    <string name="kodi_restore_unreadable">Diese Datei konnte nicht gelesen werden. Nichts wurde geändert.</string>
+    <string name="settings_dark">Dunkelmodus</string>
+    <string name="page_arrow_previous">Vorherige Seite</string>
+    <string name="page_arrow_next">Nächste Seite</string>
+</resources>
